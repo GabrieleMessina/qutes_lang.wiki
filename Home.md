@@ -18,6 +18,8 @@
 
 ## Tools
 
+- [Circuit resources](https://github.com/GabrieleMessina/qutes_lang/wiki/resources) — compare width, peak, gate costs and synthesis.
+
 - [Editing and debugging](https://github.com/GabrieleMessina/qutes_lang/wiki/editors) — playground and VS Code controls, breakpoints and state inspection.
 - [Command-line reference](https://github.com/GabrieleMessina/qutes_lang/wiki/cli) — check, run, build, explain, parse, analyze and construct.
 - [Inputs and configuration](https://github.com/GabrieleMessina/qutes_lang/wiki/configuration) — JSON inputs, project settings, encodings and resource limits.
